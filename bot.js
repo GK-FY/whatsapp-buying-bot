@@ -409,7 +409,7 @@ Placed at: ${formatKenyaTime(new Date(orders[orderID].timestamp))}
 Remark: ${remark}
 Please contact support if needed.`;
       } else if (status === 'REFUNDED') {
-        extra = '💰 Your order was refunded. Check your M-Pesa balance Incase you didn't receive please message wa.me/254701339573. Thank you.';
+        extra = '💰 Your order was refunded. Check your M-Pesa balance Incase you didnt receive please message wa.me/254701339573. Thank you.';
       } else {
         extra = 'Your order status has been updated.';
       }
