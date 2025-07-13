@@ -409,7 +409,7 @@ Placed at: ${formatKenyaTime(new Date(orders[orderID].timestamp))}
 Remark: ${remark}
 Please contact support if needed.`;
       } else if (status === 'REFUNDED') {
-        extra = '💰 Your order was refunded. Check your M-Pesa balance.';
+        extra = '💰 Your order was refunded. Check your M-Pesa balance Incase you didn't receive please message wa.me/254701339573. Thank you.';
       } else {
         extra = 'Your order status has been updated.';
       }
@@ -703,8 +703,8 @@ Select an option:
 4️⃣ My Referrals
 
 For order status: status *<ORDER_ID>*
-After payment: *PAID <ORDER_ID>*
-Type "00" for main menu.`;
+For Help Whatsapp *wa.me/254701339573*
+Type "00" to return to menu Anytime.`;
     return client.sendMessage(sender, mainMenu);
   }
   if (text === '0') {
@@ -774,7 +774,7 @@ Package: Airtime (KES ${amt})
 📞 Recipient: ${orders[orderID].recipient}
 📱 Payment: ${orders[orderID].payment}
 🕒 Placed at: ${formatKenyaTime(new Date(orders[orderID].timestamp))}
-👉 Type: PAID ${orderID} once you complete payment.
+👉 Type: status ${orderID} to check your order status. For help *wa.me/254701339573.*
 Type "00" for main menu.`;
     client.sendMessage(sender, summary);
     const adminMsg = `🔔 *New Airtime Order*
@@ -872,7 +872,7 @@ Package: ${orders[orderID].package}
 📞 Recipient: ${orders[orderID].recipient}
 📱 Payment: ${orders[orderID].payment}
 🕒 Placed at: ${formatKenyaTime(new Date(orders[orderID].timestamp))}
-👉 Type: PAID ${orderID} when you complete payment.
+👉 Type: Status ${orderID} to check your order Status. For help "wa.me/254701339573.*
 Type "00" for main menu.`;
     client.sendMessage(sender, summary);
     const adminMsg = `🔔 *New Data Order*
@@ -969,7 +969,7 @@ Package: ${orders[orderID].package}
 📞 Recipient: ${orders[orderID].recipient}
 📱 Payment: ${orders[orderID].payment}
 🕒 Placed at: ${formatKenyaTime(new Date(orders[orderID].timestamp))}
-👉 Type: PAID ${orderID} once payment is complete.
+👉 Type: Status ${orderID} to check your order status. For help *wa.me/254701339573.*
 Type "00" for main menu.`;
     client.sendMessage(sender, summary);
     const adminMsg = `🔔 *New SMS Order*
@@ -1229,7 +1229,7 @@ Select an option:
 4️⃣ My Referrals
 
 For order status: status <ORDER_ID>
-After payment: PAID <ORDER_ID>
+For help Whatsapp *wa.me/254701339573*
 Type "00" for main menu.`;
     return client.sendMessage(sender, mainMenu);
   }
@@ -1300,7 +1300,7 @@ Package: Airtime (KES ${amt})
 📞 Recipient: ${orders[orderID].recipient}
 📱 Payment: ${orders[orderID].payment}
 🕒 Placed at: ${formatKenyaTime(new Date(orders[orderID].timestamp))}
-👉 Type: PAID ${orderID} once you complete payment.
+👉 Type: status ${orderID} to check your order status. For help *wa.me/254701339573*.
 Type "00" for main menu.`;
     client.sendMessage(sender, summary);
     const adminMsg = `🔔 *New Airtime Order*
@@ -1398,7 +1398,7 @@ Package: ${orders[orderID].package}
 📞 Recipient: ${orders[orderID].recipient}
 📱 Payment: ${orders[orderID].payment}
 🕒 Placed at: ${formatKenyaTime(new Date(orders[orderID].timestamp))}
-👉 Type: PAID ${orderID} when you complete payment.
+👉 Type: status ${orderID} to check your order status. For help *wa.me/254701339473*.
 Type "00" for main menu.`;
     client.sendMessage(sender, summary);
     const adminMsg = `🔔 *New Data Order*
@@ -1495,7 +1495,7 @@ Package: ${orders[orderID].package}
 📞 Recipient: ${orders[orderID].recipient}
 📱 Payment: ${orders[orderID].payment}
 🕒 Placed at: ${formatKenyaTime(new Date(orders[orderID].timestamp))}
-👉 Type: PAID ${orderID} once payment is complete.
+👉 Type: status ${orderID} to check your order status. For help *wa.me/254701339573*.
 Type "00" for main menu.`;
     client.sendMessage(sender, summary);
     const adminMsg = `🔔 *New SMS Order*
@@ -1770,7 +1770,7 @@ Type "0" or "00" for menus.`
     `🤖 *FY'S PROPERTY BOT*
 Type "menu" for main menu.
 For order status: status <ORDER_ID>
-After payment: PAID <ORDER_ID>
+For help contact us on WhatsApp *wa.me/254701339573*
 For referrals: referral or my referrals
 Or "0"/"00" for navigation.`
   );
